@@ -12,3 +12,8 @@ pip install sentence-transformers faiss-cpu spacy requests
 - faiss-cpu: For efficient vector similarity search (CPU version; switch to faiss-gpu if you have a local GPU).
 - spacy: For text preprocessing (tokenization, entity extraction from resumes/vacancies).
 - requests: For fetching GitHub API data (e.g., repos, READMEs).
+
+### Create requirements.txt
+```bash
+python -m pip freeze > requirements.txt
+```
