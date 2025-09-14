@@ -1,5 +1,7 @@
 ## Pahase 1: Build Semantic Search for Data Retrieval & Matching
 ### Step 1: [Setting-Up-the-Environment-for-Semantic-Search](https://github.com/iliamunaev/Resume-Builder-AI/wiki/Setting-Up-the-Environment-for-Semantic-Search)
-### Step 2: [Preprocess Vacancy and Text Files](url)
-### Step 3: [Fetch and Preprocess GitHub Data](url)
-### Step 4: [Generate Embeddings for Semantic Matching](url)
+### Step 2: [Preprocess Vacancy and Text Files](https://github.com/iliamunaev/Resume-Builder-AI/wiki/Step-2:-Preprocess-Vacancy-and-Text-Files)
+### Step 3: [Fetch and Preprocess GitHub Data](https://github.com/iliamunaev/Resume-Builder-AI/wiki/Step-3:-Fetch-and-Preprocess-GitHub-Data)
+### Step 4: [Generate `inputs.json` by loading and combining the raw texts from `vacancy.txt`, `user_bio.txt`](https://github.com/iliamunaev/Resume-Builder-AI/wiki/Step-4:-Generate-inputs.json-by-loading-and-combining-the-raw-texts-from-vacancy.txt,-user_bio.txt)
+### Step 5: [Generate Embeddings for Semantic Matching](https://github.com/iliamunaev/Resume-Builder-AI/wiki/Step-5:-Generate-Embeddings-for-Semantic-Matching)
+### Step 6: [Build a FastAPI Endpoint for Semantic Matching](https://github.com/iliamunaev/Resume-Builder-AI/wiki/Step-6:-Build-a-FastAPI-Endpoint-for-Semantic-Matching)
