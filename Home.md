@@ -1,4 +1,4 @@
-## Pahase 1: Build Semantic Search for Data Retrieval & Matching
+## Pahase 1: Build Semantic Search Engine for Data Retrieval & Matching
 ### Step 1: [Setting-Up-the-Environment-for-Semantic-Search](https://github.com/iliamunaev/Resume-Builder-AI/wiki/Setting-Up-the-Environment-for-Semantic-Search)
 ### Step 2: [Preprocess Vacancy and Text Files](https://github.com/iliamunaev/Resume-Builder-AI/wiki/Step-2:-Preprocess-Vacancy-and-Text-Files)
 ### Step 3: [Fetch and Preprocess GitHub Data](https://github.com/iliamunaev/Resume-Builder-AI/wiki/Step-3:-Fetch-and-Preprocess-GitHub-Data)
