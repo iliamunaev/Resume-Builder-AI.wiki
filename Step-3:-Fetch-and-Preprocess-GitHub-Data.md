@@ -50,10 +50,12 @@ processed_data = preprocess_github_data(github_data)
 ```
 ### 6. Examples:
 #### `Bio` Example:
+
 **Input:** "Software Engineer | Python, FastAPI, Generative AI"
 
-***Output:** Entities like {"skills": ["Python", "FastAPI"], "roles": ["Software Engineer"], "experience": []}
+**Output:** Entities like {"skills": ["Python", "FastAPI"], "roles": ["Software Engineer"], "experience": []}
 #### `README` Example:
+
 **Input:** "Developed a real-time API using FastAPI and TensorFlow"
 
 **Output:** Entities like {"skills": ["FastAPI", "TensorFlow"], "roles": [], "experience": []}
