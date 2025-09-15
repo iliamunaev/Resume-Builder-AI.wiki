@@ -20,7 +20,7 @@ How to use GitHub API and get tokens read [Quickstart for GitHub REST API](https
 from config import GITHUB_TOKEN, GITHUB_USERNAME
 ```
 
-#### Example config file
+#### Example config file:
 ```txt
 GITHUB_TOKEN = "your_personal_access_token"
 GITHUB_USERNAME = "your_username"
@@ -48,6 +48,7 @@ for repo in repos[:3]:
 ```python
 processed_data = preprocess_github_data(github_data)
 ```
+### 6. Examples:
 #### `Bio` Example:
 **Input:** "Software Engineer | Python, FastAPI, Generative AI"
 
