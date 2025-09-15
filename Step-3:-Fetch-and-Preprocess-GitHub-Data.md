@@ -19,11 +19,40 @@ How to use GitHub API and get tokens read [Quickstart for GitHub REST API](https
 ```python
 from config import GITHUB_TOKEN, GITHUB_USERNAME
 ```
-### 2. 
 
+#### Example config file
+```txt
+GITHUB_TOKEN = "your_personal_access_token"
+GITHUB_USERNAME = "your_username"
+```
+
+### 2. Authorization
+```python
+headers = {"Authorization": f"token {token}"}
+github_data = {"username": username, "repos": []}
+```
+### 3. Fetch `bio`
 ```python
 github_data["profile"] = profile_resp.json().get("bio", "")
-
-readme_content = base64.b64decode(readme_resp.json()["content"]).decode("utf-8")
-
 ```
+### 4. Fetch `README`
+For test I use the first three public repo
+```python
+for repo in repos[:3]:
+# ...code...
+    readme_content = base64.b64decode(readme_resp.json()["content"]).decode("utf-8")
+# ...code...
+    return github_data
+```
+### 5. Clean and Preprocess data
+```python
+processed_data = preprocess_github_data(github_data)
+```
+#### `Bio` Example:
+**Input:** "Software Engineer | Python, FastAPI, Generative AI"
+
+***Output:** Entities like {"skills": ["Python", "FastAPI"], "roles": ["Software Engineer"], "experience": []}
+#### `README` Example:
+**Input:** "Developed a real-time API using FastAPI and TensorFlow"
+
+**Output:** Entities like {"skills": ["FastAPI", "TensorFlow"], "roles": [], "experience": []}
